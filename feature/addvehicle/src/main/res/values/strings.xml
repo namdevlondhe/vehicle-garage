@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_title">Add a vehicle</string>
+    <string name="add_back">Back</string>
+    <string name="add_mode_vin">By VIN</string>
+    <string name="add_mode_model">By make and model</string>
+    <string name="add_vin_help">The 17-character VIN is on the registration document and at the base of the windscreen.</string>
+    <string name="add_vin_label">VIN</string>
+    <string name="add_decode">Look up</string>
+    <string name="add_year">Model year</string>
+    <string name="add_make">Make</string>
+    <string name="add_model">Model</string>
+    <string name="add_reload_makes">Load makes</string>
+    <string name="add_no_models">NHTSA lists no models of this make for that year.</string>
+    <string name="add_nickname">Nickname (optional)</string>
+    <string name="add_save">Add to garage</string>
+    <string name="add_open_existing">Open it</string>
+    <string name="spec_body">Body</string>
+    <string name="spec_engine">Engine</string>
+    <string name="spec_fuel">Fuel</string>
+    <string name="spec_transmission">Transmission</string>
+    <string name="spec_plant">Built in</string>
+</resources>

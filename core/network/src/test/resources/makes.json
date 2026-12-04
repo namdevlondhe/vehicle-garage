@@ -1,0 +1,31 @@
+{
+ "Count": 4,
+ "Message": "Response returned successfully",
+ "SearchCriteria": "Vehicle Type: car",
+ "Results": [
+  {
+   "MakeId": 440,
+   "MakeName": "ASTON MARTIN",
+   "VehicleTypeId": 2,
+   "VehicleTypeName": "Passenger Car"
+  },
+  {
+   "MakeId": 441,
+   "MakeName": "TESLA",
+   "VehicleTypeId": 2,
+   "VehicleTypeName": "Passenger Car"
+  },
+  {
+   "MakeId": 442,
+   "MakeName": "JAGUAR",
+   "VehicleTypeId": 2,
+   "VehicleTypeName": "Passenger Car"
+  },
+  {
+   "MakeId": 443,
+   "MakeName": "MASERATI",
+   "VehicleTypeId": 2,
+   "VehicleTypeName": "Passenger Car"
+  }
+ ]
+}

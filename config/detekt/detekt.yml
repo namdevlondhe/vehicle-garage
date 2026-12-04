@@ -1,0 +1,30 @@
+# Builds on detekt's default rules; only project-specific overrides live here.
+naming:
+  FunctionNaming:
+    # Allow PascalCase @Composable functions.
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+  MatchingDeclarationName:
+    # Navigation files hold a route type plus its NavGraphBuilder extension; screens hold their actions type.
+    active: false
+
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    # Compose layout values (16.dp, 24.dp …) are design values, not magic numbers; test data is data.
+    excludes: ['**/test/**', '**/testing/**', '**/designsystem/**', '**/*Screen.kt', '**/*Card.kt', '**/Pickers.kt']
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+
+complexity:
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  LongParameterList:
+    ignoreDefaultParameters: true
+    # Composables take state and callbacks as parameters by design; Hilt constructors take one use case each.
+    ignoreAnnotated: ['Composable', 'Inject']
+  TooManyFunctions:
+    # A ViewModel that implements a screen's actions interface has one override per user action.
+    ignoreOverridden: true

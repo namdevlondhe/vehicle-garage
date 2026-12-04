@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="recall_channel_name">Safety recalls</string>
+    <string name="recall_channel_description">New recalls for vehicles in your garage</string>
+    <string name="new_recalls_urgent">Includes a recall that advises not to drive or to park outside</string>
+    <plurals name="new_recalls_title">
+        <item quantity="one">%1$d new recall for %2$s</item>
+        <item quantity="other">%1$d new recalls for %2$s</item>
+    </plurals>
+</resources>

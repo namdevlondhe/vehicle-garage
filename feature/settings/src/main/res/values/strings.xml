@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_recalls">Recalls</string>
+    <string name="settings_recall_checks">Check for new recalls</string>
+    <string name="settings_recall_checks_summary">Twice a day in the background, with a notification when a new recall covers one of your vehicles</string>
+    <string name="settings_wifi_only">Only on Wi-Fi</string>
+    <string name="settings_wifi_only_summary">Wait for an unmetered network before checking</string>
+    <string name="settings_check_now">Check all vehicles now</string>
+    <string name="settings_check_now_summary">You\'ll get a notification for any new recall</string>
+    <string name="settings_check_now_started">Checking in the background…</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_body">Vehicle data and recalls come from the U.S. National Highway Traffic Safety Administration (NHTSA) public APIs. This app is a sample and is not affiliated with NHTSA.</string>
+</resources>

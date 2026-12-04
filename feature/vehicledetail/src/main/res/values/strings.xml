@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="detail_back">Back</string>
+    <string name="detail_rename">Rename</string>
+    <string name="detail_remove">Remove</string>
+    <string name="detail_save">Save</string>
+    <string name="detail_cancel">Cancel</string>
+    <string name="detail_remove_title">Remove %1$s?</string>
+    <string name="detail_remove_body">Its recalls and the ones you marked as done are deleted too.</string>
+    <string name="detail_not_found_title">Vehicle not found</string>
+    <string name="detail_not_found_body">It may have been removed.</string>
+    <string name="detail_urgent_title">Safety warning</string>
+    <string name="detail_urgent_body">An open recall advises not to drive this vehicle, or to park it outside and away from buildings, until it is repaired. Contact a dealer.</string>
+    <string name="detail_recalls">Safety recalls</string>
+    <string name="detail_checked">Checked %1$s. Pull down to check again.</string>
+    <string name="detail_checked_now">Checked just now. Pull down to check again.</string>
+    <string name="detail_not_checked">Not checked yet. Pull down to check.</string>
+    <string name="detail_no_recalls">NHTSA has no recalls on record for this model and year.</string>
+    <string name="detail_source">Recalls are listed by NHTSA per make, model and year. Whether a recall applies to your exact vehicle depends on its VIN: check with a dealer or on nhtsa.gov.</string>
+    <plurals name="detail_open">
+        <item quantity="one">%1$d open</item>
+        <item quantity="other">%1$d open</item>
+    </plurals>
+    <string name="spec_body">Body</string>
+    <string name="spec_engine">Engine</string>
+    <string name="spec_fuel">Fuel</string>
+    <string name="spec_transmission">Transmission</string>
+    <string name="spec_drive">Drive</string>
+    <string name="spec_plant">Built in</string>
+    <string name="recall_campaign">Campaign %1$s</string>
+    <string name="recall_park_it">Do not drive</string>
+    <string name="recall_park_outside">Park outside</string>
+    <string name="recall_ota">Over-the-air fix</string>
+    <string name="recall_done">Done</string>
+    <string name="recall_summary">What is wrong</string>
+    <string name="recall_consequence">What can happen</string>
+    <string name="recall_remedy">The fix</string>
+    <string name="recall_notes">Notes</string>
+    <string name="recall_mark_done">Mark as done</string>
+    <string name="recall_open_nhtsa">NHTSA page</string>
+</resources>

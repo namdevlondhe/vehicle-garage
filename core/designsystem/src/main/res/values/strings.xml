@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="error_offline">You\'re offline. Check your connection and try again.</string>
+    <string name="error_server">NHTSA\'s service is not answering right now (error %1$d). Try again in a few minutes.</string>
+    <string name="error_vin_not_decoded">NHTSA could not decode this VIN: %1$s</string>
+    <string name="error_already_in_garage">This vehicle is already in your garage.</string>
+    <string name="error_unexpected">Something went wrong. Try again.</string>
+    <string name="vin_wrong_length">A VIN has 17 characters; this one has %1$d.</string>
+    <string name="vin_invalid_characters">A VIN never contains %1$s. Letters I, O and Q are often mistyped for 1 and 0.</string>
+    <string name="vin_bad_check_digit">This VIN doesn\'t add up: the 9th character should be %1$s. Check for a typo.</string>
+</resources>
